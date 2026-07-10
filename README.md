@@ -40,6 +40,12 @@ This repository is the App Store version of Pointify. It is intentionally separa
 
 Pointify does not collect user data. See `PRIVACY.md`.
 
+## Pipeline control
+
+The repository includes a small GitHub Actions validation workflow. It lists the
+Xcode project, lints the app plist files, and checks that the App Store metadata
+file is present before changes are accepted on `main`.
+
 ## Notes
 
 This project needs a Mac with Xcode to build, sign, archive, and upload. The code in this repository is ready to open in Xcode, but the final App Store upload must be done through your Apple Developer account.
